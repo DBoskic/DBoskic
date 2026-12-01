@@ -4,6 +4,8 @@
 
 Almost three decades in software delivery. Hands-on full-stack and front-end development since 1998, then CTO and VP IT at DistantJob, leading up to three engineering teams across Europe and Latin America. Today I run [VP of IT](https://github.com/VP-of-IT), my registered IT consulting company.
 
+Available immediately: full-time, part-time or contract; remote, hybrid, or on-site in Belgrade.
+
 ## Stack
 
 | Area | Technologies |
@@ -27,4 +29,4 @@ Client code is private; summaries only.
 
 [LinkedIn](https://www.linkedin.com/in/dboskic/) · [Upwork](https://www.upwork.com/freelancers/~014c8b0cc344ac78c1) · [CV](https://vpof.it/boskic.com/) · [VP of IT](https://vpof.it)
 
-Serbian (native), Bosnian · English (fluent) · Spanish, Croatian (conversational)
+Serbian (native) · English, Bosnian (fluent) · Croatian (professional working) · Spanish (conversational)
